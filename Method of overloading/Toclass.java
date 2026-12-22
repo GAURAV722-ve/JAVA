@@ -1,5 +1,5 @@
 class A{
-    final void display(){
+    void display(){
         System.out.println("Hyy i am class A");
     }
 }
